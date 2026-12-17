@@ -2,7 +2,7 @@ from os import environ
 from pathlib import Path
 
 OPENING = "You punch me into shape every night and still ask "
-PUNCHLINE = "why I'm not the soft one you fell for."
+PUNCHLINE = "why I'm not as soft as the one you fell for."
 TEXT = OPENING + PUNCHLINE
 
 
